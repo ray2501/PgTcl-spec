@@ -23,7 +23,7 @@ BuildRequires:  postgresql-devel
 BuildRequires:  tcl-devel
 Summary:        Tcl Client Library for PostgreSQL
 License:        BSD-3-Clause
-Version:        3.1.1
+Version:        3.3.2
 Release:        0
 URL:            https://github.com/flightaware/Pgtcl
 Source0:        Pgtcl-%version.tar.gz

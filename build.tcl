@@ -1,8 +1,8 @@
 #!/usr/bin/tclsh
 
 set arch "x86_64"
-set base "Pgtcl-3.1.1"
-set fileurl "https://github.com/flightaware/Pgtcl/archive/refs/tags/v3.1.1.tar.gz"
+set base "Pgtcl-3.3.2"
+set fileurl "https://github.com/flightaware/Pgtcl/archive/refs/tags/v3.3.2.tar.gz"
 
 set var [list curl -L $fileurl -o $base.tar.gz]
 exec >@stdout 2>@stderr {*}$var
